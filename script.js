@@ -14,7 +14,7 @@ function addTodo() {
   li.id = "item" + number;
   let text = document.createElement("span");
   text.id = "text" + number;
-  text.innerText = input.value; // Just the todo text, no numbering
+  text.innerText = input.value;
   let completeBtn = document.createElement("button");
   completeBtn.innerText = "Complete";
   completeBtn.className = "complete-btn";
