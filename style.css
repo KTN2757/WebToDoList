@@ -1,0 +1,135 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  color: white;
+  background: radial-gradient(circle at center, #380a6c, #000000);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 500px;
+  margin: 50px auto;
+  background: rgba(0, 0, 0, 0.3);
+  border: 2px solid #7f5af0;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #7f5af0;
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #d794ff;
+  text-shadow: 0 0 5px #d794ff, 0 0 15px #d794ff;
+  margin-bottom: 25px;
+  font-size: 2.5rem;
+}
+
+.input-section {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+#todo {
+  width: 70%;
+  padding: 12px 15px;
+  background: rgba(127, 90, 240, 0.1);
+  border: 2px solid #7f5af0;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+#todo:focus {
+  background: rgba(127, 90, 240, 0.2);
+  box-shadow: 0 0 10px #7f5af0;
+}
+
+button {
+  padding: 12px 25px;
+  background: linear-gradient(145deg, #3e0066, #5a00a1);
+  border: 2px solid #d794ff;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #d794ff;
+  text-shadow: 0 0 5px #d794ff;
+  margin-left: 10px;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #f3c6ff, 0 0 25px #ffe1ff;
+  background: linear-gradient(145deg, #5a00a1, #7a00cc);
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: rgba(127, 90, 240, 0.2);
+  padding: 15px;
+  border: 1px solid #7f5af0;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 8px #7f5af0;
+  display: flex;
+  align-items: center;
+}
+
+li span {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #66ff66;
+  opacity: 0.7;
+}
+
+.counter-section {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #d794ff;
+}
+
+.complete-btn {
+  padding: 5px 12px;
+  background: rgba(0, 255, 0, 0.2);
+  border: 1px solid #44ff44;
+  border-radius: 5px;
+  color: #66ff66;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.complete-btn:hover {
+  background: rgba(0, 255, 0, 0.3);
+  box-shadow: 0 0 8px #44ff44;
+}
+
+.delete-btn {
+  padding: 5px 12px;
+  background: rgba(255, 0, 0, 0.25);
+  border: 1px solid #ff4444;
+  border-radius: 5px;
+  color: #ff6666;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+.delete-btn:hover {
+  background: rgba(255, 0, 0, 0.45);
+  box-shadow: 0 0 8px #ff4444;
+}
